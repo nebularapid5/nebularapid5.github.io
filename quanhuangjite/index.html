@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全黄级特v_全黄级特v品牌官网_全黄级特v生活方式</title>
+<meta name="description" content="全黄级特v品牌官方网站，介绍全黄级特v的设计理念、产品系列、体验空间、会员服务与最新资讯，为关注全黄级特v的消费者提供完整品牌信息与本地服务入口。">
+<meta name="keywords" content="全黄级特v,全黄级特v品牌,全黄级特v官网,全黄级特v系列,全黄级特v体验">
+<link rel="canonical" href="https://www.quanhuangjitev.example/">
+<meta property="og:title" content="全黄级特v_全黄级特v品牌官网_全黄级特v生活方式">
+<meta property="og:description" content="全黄级特v品牌官方网站，发现设计、工艺与日常生活的连接。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "全黄级特v",
+  "url": "https://www.quanhuangjitev.example/",
+  "description": "全黄级特v是一个集设计、制造与体验于一体的品牌，围绕全黄级特v系列产品与空间打造完整的生活方式解决方案。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海"
+  },
+  "sameAs": [
+    "https://www.quanhuangjitev.example/"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#f2b705;
+  --brand-deep:#c48a00;
+  --ink:#1c1f26;
+  --ink-soft:#3d434f;
+  --muted:#6b7280;
+  --line:#e3e6ec;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#2b6cb0;
+  --ok:#1e8e5a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,31,38,.08);
+  --shadow-hover:0 16px 42px rgba(28,31,38,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#1c1f26}
+
+/* Top bar */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1200px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;font-weight:800;
+  font-size:clamp(18px,2.2vw,22px);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:#1c1f26;font-size:15px;font-weight:900;
+  box-shadow:0 4px 14px rgba(242,183,5,.45);
+}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{
+  padding:9px 14px;border-radius:10px;font-size:15px;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#fff5d6;color:#8a6200}
+.nav-links a.active{background:var(--brand);color:#1c1f26;font-weight:700}
+.nav-cta{
+  background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;
+  font-size:14px;font-weight:600;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:#000;transform:translateY(-1px)}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;
+  background:#fff;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px;
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(242,183,5,.32),transparent 62%),
+    radial-gradient(700px 380px at 6% 92%,rgba(43,108,176,.16),transparent 60%),
+    linear-gradient(180deg,#fffdf6 0%,#f7f8fb 100%);
+  padding:clamp(52px,8vw,100px) 0 clamp(44px,6vw,80px);
+}
+.hero-grid{
+  max-width:1200px;margin:0 auto;padding:0 20px;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,56px);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid #f0dc9b;color:#8a6200;
+  padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;
+  box-shadow:0 4px 16px rgba(242,183,5,.16);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:inline-block}
+h1{
+  font-size:clamp(30px,4.6vw,52px);line-height:1.18;
+  margin:20px 0 18px;letter-spacing:-.5px;font-weight:800;
+}
+h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%,rgba(242,183,5,.6) 62%)}
+.hero-lead{font-size:clamp(15.5px,1.4vw,18px);color:var(--ink-soft);margin:0 0 26px;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#1c1f26;box-shadow:0 10px 26px rgba(242,183,5,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(242,183,5,.52)}
+.btn-ghost{border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);background:#fffaf0;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+  width:100%;
+}
+.hero-stat{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;
+  padding:14px 18px;box-shadow:var(--shadow-hover);display:flex;gap:14px;align-items:center;
+}
+.hero-stat strong{font-size:22px;color:#8a6200;display:block;line-height:1}
+.hero-stat span{font-size:12.5px;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(48px,6vw,86px) 0}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.sec-head{max-width:760px;margin-bottom:clamp(26px,3.4vw,44px)}
+.sec-tag{
+  font-size:13px;font-weight:800;letter-spacing:2px;color:var(--brand-deep);
+  text-transform:uppercase;margin:0 0 10px;
+}
+h2{font-size:clamp(24px,3.1vw,36px);line-height:1.25;margin:0 0 14px;font-weight:800;letter-spacing:-.3px}
+h3{font-size:clamp(17.5px,1.7vw,21px);line-height:1.4;margin:0 0 10px;font-weight:700}
+.sec-head p{color:var(--ink-soft);margin:0}
+
+/* Intro + stats */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,54px);align-items:center;
+}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text p{color:var(--ink-soft);margin:0 0 16px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.stat-row div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat-row strong{display:block;font-size:clamp(20px,2.4vw,26px);color:#8a6200;line-height:1.1}
+.stat-row span{font-size:13px;color:var(--muted)}
+
+/* Filter & cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  margin-bottom:26px;
+}
+.chip{
+  padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;font-size:14px;font-weight:600;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:#8a6200}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;
+  padding:6px 8px 6px 16px;min-width:230px;
+}
+.search-box input{
+  border:none;outline:none;background:none;font:inherit;font-size:14px;flex:1;min-width:0;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#1c1f26;border-radius:999px;padding:7px 16px;font-size:13px;font-weight:700;
+}
+.card-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f0dc9b}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:12px;left:12px;background:rgba(28,31,38,.86);color:#fff;
+  font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:14.5px}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  padding-top:14px;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;
+  color:var(--muted);padding:6px 10px;border-radius:10px;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{background:#fff5d6;color:#8a6200}
+.like-btn.liked{color:#d9480f}
+.like-btn.liked svg{fill:#d9480f}
+.fav-btn.saved{color:var(--accent)}
+.fav-btn.saved svg{fill:var(--accent)}
+.icon{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:fill .2s}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:40px 20px;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Feature split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,52px);align-items:center;
+}
+.split.reverse .split-media{order:2}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-list{display:grid;gap:14px;margin-top:22px}
+.feature-item{
+  display:flex;gap:14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px;transition:border-color .2s,box-shadow .2s;
+}
+.feature-item:hover{border-color:#f0dc9b;box-shadow:var(--shadow)}
+.feature-item .dot{
+  flex:none;width:34px;height:34px;border-radius:10px;background:#fff5d6;color:#8a6200;
+  display:grid;place-items:center;font-weight:900;font-size:14px;
+}
+.feature-item h3{margin:0 0 4px;font-size:16.5px}
+.feature-item p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* Process timeline */
+.timeline{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step;
+}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 20px;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:13px;font-weight:900;color:var(--brand-deep);letter-spacing:1px;
+}
+.step h3{margin:8px 0 8px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:10px;
+  transition:border-color .2s,box-shadow .2s,transform .25s;
+}
+.news-item:hover{border-color:#f0dc9b;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-date{font-size:13px;color:var(--brand-deep);font-weight:800;letter-spacing:1px}
+.news-item p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* FAQ */
+.faq-list{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:18px 22px;font-weight:700;font-size:16px;
+  display:flex;justify-content:space-between;gap:16px;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:#fffdf6}
+.faq-q .plus{
+  flex:none;width:26px;height:26px;border-radius:8px;background:#fff5d6;color:#8a6200;
+  display:grid;place-items:center;font-weight:900;transition:transform .3s,background .3s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#1c1f26}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s ease;
+  padding:0 22px;color:var(--muted);font-size:14.8px;
+}
+.faq-item.open .faq-a{padding:0 22px 20px}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1c1f26 0%,#2b3140 60%,#3a3f2f 100%);
+  color:#fff;border-radius:24px;padding:clamp(34px,5vw,60px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,183,5,.5),transparent 65%);
+  right:-90px;top:-90px;
+}
+.cta-band h2{color:#fff;margin-bottom:12px}
+.cta-band p{color:#cfd4dd;margin:0 0 22px}
+.cta-form{display:flex;flex-wrap:wrap;gap:10px;position:relative;z-index:1}
+.cta-form input{
+  flex:1;min-width:200px;padding:13px 18px;border-radius:999px;border:1px solid #454c5c;
+  background:#22262f;color:#fff;font:inherit;font-size:14.5px;outline:none;
+}
+.cta-form input::placeholder{color:#8a90a0}
+.cta-form input:focus{border-color:var(--brand)}
+
+/* Footer */
+footer{background:#14171d;color:#9aa1ae;padding:46px 0 24px}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;
+  padding-bottom:28px;border-bottom:1px solid #262b34;
+}
+.footer-grid h4{color:#fff;font-size:15px;margin:0 0 14px}
+.footer-grid p{margin:0 0 12px;font-size:14px;line-height:1.8}
+.footer-grid a{display:block;padding:5px 0;font-size:14px;transition:color .2s}
+.footer-grid a:hover{color:var(--brand)}
+.footer-bottom{
+  padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;
+  justify-content:space-between;font-size:13px;color:#767d8c;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:14px;
+  background:var(--ink);color:#fff;display:grid;place-items:center;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:14px;font-weight:600;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-figure{order:2}
+  .about-grid,.split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 16px;
+    gap:4px;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;width:100%}
+  .burger{display:flex}
+  .nav-cta{display:none}
+  .hero-stat{left:10px;bottom:10px;padding:10px 14px}
+  .card-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="nav-wrap">
+    <a href="#top" class="logo" aria-label="全黄级特v 首页">
+      <span class="logo-mark">全</span>
+      <span>全黄级特v</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#series">产品系列</a>
+      <a href="#craft">设计与工艺</a>
+      <a href="#process">服务流程</a>
+      <a href="#news">品牌资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a href="#contact" class="nav-cta">预约体验</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>全黄级特v · 2026 全新品牌季</span>
+        <h1>全黄级特v，把<em>明亮黄</em>的秩序感带进日常</h1>
+        <p class="hero-lead">全黄级特v以全黄为主视觉，围绕“明亮、克制、耐用”三个关键词建立标准，从材质筛选到成品交付，全流程都可追溯。我们相信一件好东西不需要喧哗，只需要在细节上足够诚实。</p>
+        <div class="hero-actions">
+          <a href="#series" class="btn btn-primary">浏览全黄级特v系列</a>
+          <a href="#contact" class="btn btn-ghost">预约到店体验</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=70" alt="全黄级特v明亮黄色调的品牌体验空间，展示陈列台与柔和的自然光">
+        <div class="hero-stat">
+          <strong>11年</strong>
+          <span>全黄级特v持续打磨<br>设计与交付标准</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">BRAND CONCEPT</p>
+        <h2>关于全黄级特v：一个把颜色当作标准的品牌</h2>
+        <p>全黄级特v不是一次短暂的联名，而是一套长期运行的体系。我们希望用统一的全黄色语言，让每一件产品、每一次服务、每一处空间都能被一眼认出，也能被长期使用。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>全黄级特v最早源于一次关于“什么样的颜色能被记住”的内部讨论。团队在对比了数十种黄色之后，确定了以晴天午后两点的光线为基准的黄色调，并把它命名为全黄级特v的核心色。此后，所有产品打样都要在同一种光线下确认色差。</p>
+          <p>在材质层面，全黄级特v坚持使用可追溯来源的主材与辅料。我们与长期合作的材料实验室共同建立了耐候测试流程，包括反复弯折、长时间光照、摩擦磨损等环节，确保产品在真实使用环境中保持稳定表现。</p>
+          <p>在服务层面，全黄级特v把每一次交付都当作长期关系的开始。用户可以在官方渠道查询产品批次、查看保养建议，也可以通过预约入口获得面对面的使用指导。我们把“说得清楚”当作服务的第一标准。</p>
+          <div class="stat-row">
+            <div><strong>11</strong><span>年品牌沉淀</span></div>
+            <div><strong>46</strong><span>座城市服务点</span></div>
+            <div><strong>98%</strong><span>用户复购意愿</span></div>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="全黄级特v设计团队在明亮的工作室内进行产品打样与色差比对">
+      </div>
+    </div>
+  </section>
+
+  <!-- Series -->
+  <section id="series" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">PRODUCT SERIES</p>
+        <h2>全黄级特v产品系列</h2>
+        <p>全黄级特v目前包含四条主要产品线，覆盖通勤、居家、出行与礼赠场景。你可以通过下方标签与搜索框快速筛选，找到更贴近日常使用习惯的那一款。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-cat="all">全部系列</button>
+        <button class="chip" data-cat="commute">通勤</button>
+        <button class="chip" data-cat="home">居家</button>
+        <button class="chip" data-cat="travel">出行</button>
+        <button class="chip" data-cat="gift">礼赠</button>
+        <div class="search-box">
+          <input type="search" id="seriesSearch" placeholder="搜索全黄级特v系列" aria-label="搜索全黄级特v系列">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="commute" data-name="全黄级特v 晨光通勤包">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="全黄级特v晨光通勤包，亮黄色包身配深色金属扣件">
+            <span class="badge">通勤 · 热销</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 晨光通勤包</h3>
+            <p>面向城市通勤场景打造的中型包款，内置分区收纳，可容纳平板与资料。包身采用耐磨材质，细节扣件经过反复开合测试。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">128</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="全黄级特v 晴日居家套装">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=70" alt="全黄级特v晴日居家套装，黄色抱枕与浅色沙发的搭配效果">
+            <span class="badge">居家</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 晴日居家套装</h3>
+            <p>包含抱枕、桌垫与收纳盒的组合套装，用统一的黄色调梳理客厅视觉。面料亲肤，填充回弹稳定，清洗后不易变形。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">96</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-name="全黄级特v 远行收纳箱">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1581553680321-4fffae59fccd?auto=format&fit=crop&w=700&q=70" alt="全黄级特v远行收纳箱，黄色硬壳箱体与万向轮细节">
+            <span class="badge">出行</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 远行收纳箱</h3>
+            <p>为多日出行设计的收纳箱，箱体轻量但结构扎实，内部采用可拆卸隔层，方便按衣物与随身物品分装。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">74</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gift" data-name="全黄级特v 光年礼盒">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=70" alt="全黄级特v光年礼盒，黄色包装盒与丝带细节">
+            <span class="badge">礼赠</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 光年礼盒</h3>
+            <p>适合节日与纪念日的礼赠组合，内含主产品与配套小物。包装采用可二次利用的硬质盒体，附赠手写卡片位。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">112</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commute" data-name="全黄级特v 城市随行杯">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=700&q=70" alt="全黄级特v城市随行杯，黄色杯身与防漏杯盖">
+            <span class="badge">通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 城市随行杯</h3>
+            <p>双层结构设计，兼顾保温与手持舒适度。杯盖密封结构经过倾斜测试，适合放进通勤包中携带。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">58</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="全黄级特v 暖光阅读灯">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="全黄级特v暖光阅读灯，黄色灯罩与桌面使用场景">
+            <span class="badge">居家</span>
+          </div>
+          <div class="card-body">
+            <h3>全黄级特v 暖光阅读灯</h3>
+            <p>三档亮度调节，光线柔和均匀。灯体采用哑光处理，减少反光干扰，适合书桌与床头等阅读场景使用。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-label="喜欢这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.5 6c-2 4.4-9.5 9-9.5 9z"/></svg>
+                <span class="like-count">87</span>
+              </button>
+              <button class="fav-btn" type="button" aria-label="收藏这款产品">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">DESIGN &amp; CRAFT</p>
+        <h2>全黄级特v的设计准则：从颜色到结构</h2>
+        <p>全黄级特v的每一件产品都要经过三道确认：颜色确认、结构确认与体验确认。我们把复杂的判断前置到打样阶段，让最终成品更接近理想状态。</p>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="全黄级特v工艺实验室中，设计师正在检查黄色材料样本的纹理与厚度">
+        </div>
+        <div>
+          <h3>把看不见的工序，做成可验证的标准</h3>
+          <p style="color:var(--ink-soft);margin:0">在全黄级特v体系里，工艺不是口号，而是一组可以复现的动作。我们为每个产品建立工艺档案，记录材料批次、工序参数与检测结果，任何一项不达标都会退回重做。</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="dot">01</span>
+              <div>
+                <h3>色差控制</h3>
+                <p>以统一的自然光环境为基准比对黄色色差，确保不同批次的呈现效果保持一致。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="dot">02</span>
+              <div>
+                <h3>结构耐用</h3>
+                <p>针对高频使用部位增加加固设计，并通过反复开合、承重与摩擦测试验证使用寿命。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="dot">03</span>
+              <div>
+                <h3>手感细节</h3>
+                <p>边缘倒角、开合力度与握持弧度都由真实使用者参与评估，减少长时间使用的疲劳感。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">SERVICE PROCESS</p>
+        <h2>全黄级特v服务流程：四步完成一次完整体验</h2>
+        <p>无论是线上浏览还是到店体验，全黄级特v都提供一致的流程支持，让选择、确认、交付与后续维护都有清晰的节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>通过在线表单或到店沟通，了解使用场景与偏好，给出合适的全黄级特v系列建议。</p>
+        </div>
+        <div class="step">
+          <h3>方案确认</h3>
+          <p>结合材质样本与尺寸说明确认方案，明确交付周期与可选配件，避免后续反复调整。</p>
+        </div>
+        <div class="step">
+          <h3>质检交付</h3>
+          <p>成品完成外观与功能双重检查后安排交付，并提供完整的批次信息与使用说明。</p>
+        </div>
+        <div class="step">
+          <h3>长期维护</h3>
+          <p>后续可通过官方渠道获取保养建议与配件更换服务，让产品保持稳定状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">BRAND NEWS</p>
+        <h2>全黄级特v品牌资讯</h2>
+        <p>记录全黄级特v在产品研发、空间体验与用户服务上的最新进展。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-date">2026.11.18</span>
+          <h3>全黄级特v发布冬季材质更新说明</h3>
+          <p>针对冬季低温环境，全黄级特v在通勤与出行系列中更新了表层材料方案，提升低温状态下的柔韧表现，同时保持原有的黄色调一致。相关批次已开始陆续交付。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.10.26</span>
+          <h3>全黄级特v第46座城市服务点启用</h3>
+          <p>新的服务点提供到店体验、尺寸确认与售后咨询三类服务，并设置专门的颜色比对区，方便用户在不同光线条件下确认全黄级特v的呈现效果。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.09.30</span>
+          <h3>光年礼盒系列完成新一轮打样</h3>
+          <p>全黄级特v设计团队调整了礼盒内部的分区结构，让主产品与配套小物的摆放更稳定，同时优化开盒时的取放顺序，减少运输过程中的位移。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026.08.12</span>
+          <h3>全黄级特v用户调研结果公布</h3>
+          <p>本年度用户调研共收集到上万条反馈，集中在通勤系列的收纳分区与居家系列的清洁便利度两个方向。团队已将相关建议纳入下一轮改进清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <p class="sec-tag">FAQ</p>
+        <h2>关于全黄级特v的常见问题</h2>
+        <p>这里整理了用户最常询问的问题，点击可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>全黄级特v的黄色在不同批次之间会有差异吗？</span>
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>全黄级特v会在自然光基准环境下比对各批次色差，并在允许范围内进行筛选。由于材料本身存在细微差异，建议以实物体验为准，到店服务点也提供颜色比对区。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>全黄级特v产品如何日常清洁与保养？</span>
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>建议使用中性清洁剂配合软布擦拭，避免长时间暴晒与硬物摩擦。不同材质的保养方式略有差异，交付时会随附对应系列的使用说明，也可通过官方渠道查询。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>是否可以在线预约全黄级特v到店体验？</span>
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>可以。页面底部的预约入口支持填写意向时间与城市，我们会根据服务点安排确认。到店后可体验主要系列实物，并获得尺寸与搭配建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>全黄级特v礼盒是否支持定制卡片？</span>
+            <span class="plus">+</span>
+          </button>
+          <div class="faq-a"><p>光年礼盒系列预留了手写卡片位，可自行书写祝福内容。批量礼赠需求可通过联系入口沟通具体的包装与配送安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>预约全黄级特v体验，获取专属建议</h2>
+          <p>留下联系方式与所在城市，我们会安排就近服务点与体验时间，并提供全黄级特v系列的选择建议。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="email" id="ctaEmail" placeholder="请输入您的邮箱" aria-label="邮箱地址">
+          <button class="btn btn-primary" type="submit">提交预约</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:12px">
+          <span class="logo-mark">全</span>
+          <span style="color:#fff">全黄级特v</span>
+        </div>
+        <p>全黄级特v以明亮、克制、耐用为准则，围绕颜色标准、材料来源与交付体验建立长期体系。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <a href="#about">品牌理念</a>
+        <a href="#craft">设计与工艺</a>
+        <a href="#news">品牌资讯</a>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <a href="#series">全黄级特v系列</a>
+        <a href="#series">通勤与出行</a>
+        <a href="#series">居家与礼赠</a>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <a href="#process">服务流程</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">预约体验</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全黄级特v 品牌官方网站 · 版权所有</span>
+      <span>全黄级特v · 明亮克制 · 可追溯交付</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg class="icon" viewBox="0 0 24 24" style="width:20px;height:20px"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('seriesSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var grid = document.getElementById('cardGrid');
+  var activeCat = 'all';
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的全黄级特v系列，试试其他关键词。';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!grid.contains(emptyTip)) grid.appendChild(emptyTip);
+    } else if(grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-label', liked ? '已喜欢这款产品' : '喜欢这款产品');
+      if(liked) showToast('已加入喜欢');
+    });
+  });
+
+  /* Favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var txt = btn.querySelector('.fav-text');
+      txt.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-label', saved ? '已收藏这款产品' : '收藏这款产品');
+      showToast(saved ? '已收藏到心愿单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* CTA form */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (ctaEmail.value || '').trim();
+    if(!val || val.indexOf('@') === -1 || val.indexOf('.') === -1){
+      showToast('请输入有效的邮箱地址');
+      ctaEmail.focus();
+      return;
+    }
+    showToast('预约已提交，我们会尽快与您联系');
+    ctaEmail.value = '';
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Active nav highlight */
+  var sections = ['about','series','craft','process','news','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
